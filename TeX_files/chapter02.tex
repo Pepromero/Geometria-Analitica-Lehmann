@@ -1,0 +1,187 @@
+\chapter{Segundo capítulo}
+
+\textbf{EJERCICIOS. Grupo 5, página 40.} \\
+\indent En cada uno de los ejercicios 1-25 discútase la ecuación estudiando las intercepciones, simetría y extensión. Después trácese la gráfica correspondiente.
+
+\begin{enumerate}[label=\arabic*., start=1]
+
+\item $5 x + 4 y - 20 = 0$. \par
+
+	\begin{center}
+	\begin{tikzpicture}[line cap=round, scale=0.8] % Flechas bonitas
+		\draw[very thick] (-3,0) -- (0,0);
+		\draw[very thick, -{Latex}] (0,0) -- (9,0) node[right] {$X$};
+		\draw[very thick] (0,-3) -- (0,0);
+		\draw[very thick, -{Latex}] (0,0) -- (0,5) node[above] {$Y$};
+		\node[left] at (-3,0) {$X'$};
+		\node[below] at (0,-3) {$Y'$};
+		\node[below left] at (0,0) {$O$};
+		\end{tikzpicture}
+	\end{center}	
+
+
+\item $3 x - 2 y = 0$. \par
+\textit{\textbf{Intercepciones}. Con el eje $X$: $y=0$, sustituyendo en la ecuación; $3x-2(0)=0$, despejando se tiene $x=0$. Con el eje $Y$: $x=0$, sustituyendo en la ecuación; $3(0)-2y=0$, despejando se tiene $y=0$. La única intercepción es el origen, el punto $(0,0)$.}\\
+
+
+
+\begin{center}
+	% Tabla automática con dos decimales
+\begin{autotabla}{\frac{3}{2}x}
+	-4 & \evalpt{(3/2)*(-4)} \\
+	-3 & \evalpt{(3/2)*(-3)} \\
+	-2 & \evalpt{(3/2)*(-2)} \\
+	-1 & \evalpt{(3/2)*(-1)} \\
+	0 & \evalpt{(3/2)* 0} \\
+	1 & \evalpt{(3/2)* 1} \\
+	2 & \evalpt{(3/2)* 2} \\
+	3 & \evalpt{(3/2)* 3} \\
+	4 & \evalpt{(3/2)* 4} \\
+\end{autotabla}
+	
+	\vspace{1cm}
+
+\begin{tikzpicture}
+	\begin{axis}[
+		axis lines = middle,
+		every axis line/.append style={->, >=Stealth},
+		width=10cm, height=10cm,
+		domain=-6:6,
+		samples=100,
+		xmin=-4, xmax=4,
+		ymin=-6, ymax=6,
+		xtick distance=1,
+		ytick distance=1,
+		grid=none,
+		thick,
+		xlabel style={at={(axis description cs:1.05,0)}, anchor=west},
+		ylabel style={at={(axis description cs:0,1.05)}, anchor=south},
+		extra description/.append code={
+			\node at (axis cs:-4,0) [anchor=east] {$X'$};
+			\node at (axis cs:0,6) [anchor=south] {$Y$};
+			\node at (axis cs:0,-6) [anchor=north] {$Y'$};
+			\node at (axis cs:4,0) [anchor=west] {$X$};
+		}
+		]
+		% Gráfica de la función
+		\addplot[black, smooth, thick] {(3/2)*x}; 
+		
+		% Puntos
+		\addplot[
+		only marks,
+		mark options={fill=white},
+		mark=*,
+		black,
+		mark size=2pt
+		]
+		coordinates {
+			(-4, \fpeval{(3/2)*(-4)})
+			(-3, \fpeval{(3/2)*(-3)})
+			(-2, \fpeval{(3/2)*(-2)})
+			(-1, \fpeval{(3/2)*(-1)})
+			( 0, \fpeval{(3/2)*( 0)})
+			( 1, \fpeval{(3/2)*( 1)})
+			( 2, \fpeval{(3/2)*( 2)})
+			( 3, \fpeval{(3/2)*( 3)})
+			( 4, \fpeval{(3/2)*( 4)})
+		};
+		\node[below right, xshift=1pt, yshift=1pt] at (0,0) {$(0,0)$};
+	\end{axis}
+\end{tikzpicture}
+	
+\end{center}
+
+\item $3 x^2 + 3 y^2 - 10 = 0$. \par
+
+
+
+\item $3 x^2 + 4 y^2 - 12 = 0$. \par
+
+
+
+\item $4 x^2 + 3 y^2 - 12 = 0$. \par
+
+
+\item $4 x^2 - 9 y^2 - 36 = 0$. \par
+
+
+\item $9 x^2 - 4 y^2 - 36 = 0$. \par
+
+
+\item $16 x^2 - y = 0$. \par
+
+
+\item $16 y^2 - X = 0$. \par
+
+
+\item $x^2 - y^2 - 9 = 0$. \par
+
+
+\item $y = x^3 + x^2 - 9 x - 9$. \par
+
+
+\item $8 x^3 - y = 0$. \par
+
+
+\item $x^3 - x - y = 0$. \par
+
+
+\item $x^4 - 9 x^2 - y = 0$. \par
+
+
+\item $x - y^4 + 9 y^2 = 0$. \par
+
+
+\item $x^3 - y^3 = 0$. \par
+
+
+\item $x^2 + y^2 - 4y = 0$. \par
+
+
+\item $x^2 - 6x + y^2 = 0$. \par
+
+
+\item $x^2 + y^2 - 2x - 2y = 14$. \par
+
+
+\item $x^2 - 4 x - 4 y + l6 = 0$. \par
+
+
+\item $x^2 + 4x+ 3y + 1 = 0$. \par
+
+
+\item $y^3 - 2x - 8y + 12 = 0$. \par
+
+
+\item $x^2 + 4y^2 - 2 X - 16y + 13 = 0$. \par
+
+
+\item $4x^2 - y^2 - 2y = 2$. \par
+
+
+\item $y^2 - 9x^2 - 18x - 8y - 2 = 0$. \par
+
+
+\item Enunciar y demostrar el recíproco del teorema 1, Artículo 16. \par
+
+
+\item Demostrar el teorema 2, Artículo 16. \par
+
+
+\item Enunciar y demostrar el recíproco del teorema 3, Artículo 16. \par
+
+
+\item Demostrar el siguiente teorema: Si la ecuación de una curva no se altera
+cuando se intercambian las variables $x$ y $y$, la curva es simétrica con respecto a
+la recta que pasa por el origen y es bisectriz de los cuadrantes I y III. \par
+
+
+\item Demostrar el siguiente teorema: Si la ecuación de una curva no se altera
+al sustituir la variable $x$ por $-y$ y la variable $y$ por $-x$, la curva es simétrica
+con respecto a la recta que pasa por el origen y es biiectriz de los cuadrantes II y IV. \par
+
+
+
+\end{enumerate}
+
+

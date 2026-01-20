@@ -1,0 +1,45 @@
+%	% Gráfica de la función con puntos
+%\begin{tikzpicture}
+%	\begin{axis}[
+	%		axis lines = middle,
+	%		scale only axis,
+	%		width=8cm, height=8cm,
+	%		domain=-4:4,
+	%		samples=100,
+	%		unit vector ratio=1 1, % <-- esto garantiza círculos redondos
+	%		grid=none,
+	%		thick,
+	%		xlabel style={at={(axis description cs:1.05,0)}, anchor=west},
+	%		ylabel style={at={(axis description cs:0,1.05)}, anchor=south},
+	%		extra description/.append code={
+		%			\node at (axis cs:-6,0) [anchor=east] {$X'$};
+		%			\node at (axis cs:0,6) [anchor=south] {$Y$};
+		%			\node at (axis cs:0,-6) [anchor=north] {$Y'$};
+		%			\node at (axis cs:6,0) [anchor=west] {$X$};
+		%		}
+	%		]
+	%		% Gráfica de la función (línea negra)
+	%		\addplot[black, smooth, thick] {(3/2)*x};
+	%		
+	%		% Puntos blancos (circulitos vacíos) SIN deformación
+	%		\addplot[
+	%		only marks,
+	%		mark options={fill=white},
+	%		mark=*,
+	%		black,
+	%		mark size=2pt,
+	%		transform shape=false
+	%		]
+	%		coordinates {
+		%			(-4, \fpeval{(3/2)*(-4)})
+		%			(-3, \fpeval{(3/2)*(-3)})
+		%			(-2, \fpeval{(3/2)*(-2)})
+		%			(-1, \fpeval{(3/2)*(-1)})
+		%			( 0, \fpeval{(3/2)*( 0)})
+		%			( 1, \fpeval{(3/2)*( 1)})
+		%			( 2, \fpeval{(3/2)*( 2)})
+		%			( 3, \fpeval{(3/2)*( 3)})
+		%			( 4, \fpeval{(3/2)*( 4)})
+		%		};
+	%	\end{axis}
+%\end{tikzpicture}

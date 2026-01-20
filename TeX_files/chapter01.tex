@@ -1,0 +1,1211 @@
+\setcounter{chapter}{0}
+\chapter{SISTEMAS DE COORDENADAS}
+
+\textbf{Ejercicios, Grupo 1, página 8.} \\
+\indent Dibujar una figura para cada ejercicio.
+
+\begin{enumerate}[label=\arabic*., start=1]
+	
+	\item Si A y B son dos puntos diferentes de una recta dirigida, demostrar que\\
+\[
+\overbar{AB} + \overbar{BA} = 0 \quad \text{y} \quad \overbar{AA} = \overbar{BB} = 0
+\]
+
+\begin{center}
+	\begin{tikzpicture}
+
+		\draw[very thick, -{Latex}] (-2,0) -- (1.7,0); % Línea continua con flecha moderna
+		
+		% Puntos A, C y B
+		\filldraw[fill=white, draw=black, thick] (-1,0) circle (2pt);
+		\filldraw[fill=white, draw=black, thick] (0.5,0) circle (2pt);
+%		\filldraw[fill=white, draw=black, thick] (2,0) circle (3pt);
+		
+		% Etiquetas
+		\node[above, yshift=3pt] at (-1,0) {\textbf{$A$}};
+		\node[above, yshift=3pt] at (0.5,0) {\textbf{$B$}};
+%		\node[above, yshift=3pt] at (1,0) {\textbf{$B$}};
+		
+		% Etiqueta abajo
+%		\node at (0,-0.8) {\textit{(a)}};
+	\end{tikzpicture}
+\end{center}
+
+\textbf{\textit{Solución:}} \\
+\textit{De acuerdo con la ec. (1) del Artículo 2, tenemos que $\overbar{AB} = - \overbar{BA}$, por lo tanto:}\\
+\[
+\overbar{AB} + \overbar{BA} = \overbar{AB} + (- \overbar{BA}) = 0
+\]
+
+\textit{Si consideramos que los punto $A$ y $B$ tienen las coordenadas $A(x_1)$ y $B(x_2)$ tenemos, por el Teorema 1 del Artículo 3:}
+\vspace{-0.1em}
+\begin{align*}
+\overbar{AA} &= \left| x_1 - x_1 \right| =0 \\
+\overbar{BB} &= \left| x_2 - x_2 \right| =0 \\
+\overbar{AA} &= \overbar{BB} =0
+\end{align*}
+
+%%%% EJERCICIO 2.
+	\item Demostrar que las relaciones (d), (e) y (f) son casos particulares de la
+	relación (2) de1 Artículo 2. \\
+
+\textbf{\textit{Solución:}} \\
+\textit{\textbf{Caso (d)}:} \\
+\vspace{-1em}
+\textit{De acuerdo con la relación (2) del Artículo 2, $\overbar{AB} + \overbar{BC} = \overbar{AC}$, por lo tanto:}
+
+\begin{center}
+	\begin{tikzpicture}
+		
+		\draw[very thick, -{Latex}] (-2,0) -- (2,0); % Línea continua con flecha moderna
+		
+		% Puntos A, B y C
+		\filldraw[fill=white, draw=black, thick] (-1,0) circle (2pt);
+		\filldraw[fill=white, draw=black, thick] (0,0) circle (2pt);
+		\filldraw[fill=white, draw=black, thick] (1,0) circle (2pt);
+		
+		% Etiquetas
+		\node[above, yshift=3pt] at (-1,0) {\textbf{$B$}};
+		\node[above, yshift=3pt] at (0,0) {\textbf{$C$}};
+		\node[above, yshift=3pt] at (1,0) {\textbf{$A$}};
+		
+		% Etiqueta abajo
+		\node at (0,-0.5) {\textit{(d)}};
+	\end{tikzpicture}
+\end{center}
+
+\vspace{-2em}
+\begin{align*}
+\overbar{BC} + \overbar{CA} &= \overbar{BA} \\
+\overbar{BC} + (-\overbar{AC}) &= -\overbar{BA}\\
+\intertext{\textit{Eliminando paréntesis y ordenando:}}
+\overbar{AB} + \overbar{BC} &= \overbar{AC}
+\end{align*}
+
+\textit{\textbf{Caso (e)}:} \\
+\vspace{-2em}
+\begin{center}
+	\begin{tikzpicture}
+		
+		\draw[very thick, -{Latex}] (-2,0) -- (2,0); % Línea continua con flecha moderna
+		
+		% Puntos A, B y C
+		\filldraw[fill=white, draw=black, thick] (-1,0) circle (2pt);
+		\filldraw[fill=white, draw=black, thick] (0,0) circle (2pt);
+		\filldraw[fill=white, draw=black, thick] (1,0) circle (2pt);
+		
+		% Etiquetas
+		\node[above, yshift=3pt] at (-1,0) {\textbf{$C$}};
+		\node[above, yshift=3pt] at (0,0) {\textbf{$B$}};
+		\node[above, yshift=3pt] at (1,0) {\textbf{$A$}};
+		
+		% Etiqueta abajo
+		\node at (0,-0.5) {\textit{(e)}};
+	\end{tikzpicture}
+\end{center}
+\vspace{-2em}
+\begin{align*}
+	\overbar{CB} + \overbar{BA} &= \overbar{CA} \\
+	-\overbar{BC} + (-\overbar{AB}) &= -\overbar{AC}\\
+	\intertext{\textit{Eliminando paréntesis y ordenando:}}
+	\overbar{AB} + \overbar{BC} &= \overbar{AC}
+\end{align*}
+
+\textit{\textbf{Caso (f)}:} \\
+\vspace{-2em}
+\begin{center}
+	\begin{tikzpicture}
+		
+		\draw[very thick, -{Latex}] (-2,0) -- (2,0); % Línea continua con flecha moderna
+		
+		% Puntos A, B y C
+		\filldraw[fill=white, draw=black, thick] (-1,0) circle (2pt);
+		\filldraw[fill=white, draw=black, thick] (0,0) circle (2pt);
+		\filldraw[fill=white, draw=black, thick] (1,0) circle (2pt);
+		
+		% Etiquetas
+		\node[above, yshift=3pt] at (-1,0) {\textbf{$B$}};
+		\node[above, yshift=3pt] at (0,0) {\textbf{$A$}};
+		\node[above, yshift=3pt] at (1,0) {\textbf{$C$}};
+		
+		% Etiqueta abajo
+		\node at (0,-0.5) {\textit{(f)}};
+	\end{tikzpicture}
+\end{center}	
+\vspace{-2em}
+\begin{align*}
+	\overbar{BA} + \overbar{AC} &= \overbar{BC} \\
+	-\overbar{AB} + \overbar{AC} &= \overbar{BC}\\
+	\intertext{\textit{Ordenando:}}
+	\overbar{AB} + \overbar{BC} &= \overbar{AC}
+\end{align*}
+\newpage
+
+%%%% EJERCICIO 3.
+	\item Si A, B, C y D son cuatro puntos distintos cualesquiera de una recta
+	dirigida, demostrar que, para todas las ordenaciones posibles de estos puntos
+	sobre la recta, se verifica la igualdad. \\
+	\vspace{-1em}
+	\[
+	\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}
+	\]
+	\textbf{\textit{Solución:}} \\
+	\textit{Hay 4! = 24 ordenaciones posibles de 4 puntos que son:}
+\[
+\begin{tikzpicture}[
+	every node/.style={anchor=center},
+	arrow/.style={ultra thick, -{Latex[length=3mm]}},
+	dot/.style={circle, draw, fill=white, inner sep=1.5pt},
+	font=\bfseries
+	]
+	
+	% Matriz de 2x3
+	\matrix (m) [matrix of nodes, row sep=-0.1cm, column sep=0cm]
+	{
+		% Fila 1
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{A}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{B}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{C}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{D}};
+			\node at (0,-0.4) {\textit{(a)}};
+		\end{tikzpicture}
+		&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{A}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{B}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{D}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{C}};
+			\node at (0,-0.4) {\textit{(b)}};
+		\end{tikzpicture}
+		&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{A}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{C}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{B}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{D}};
+			\node at (0,-0.4) {\textit{(c)}};
+		\end{tikzpicture}
+		\\
+		% Fila 2
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{A}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{C}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{D}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{B}};
+			\node at (0,-0.4) {\textit{(d)}};
+		\end{tikzpicture}
+		&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{A}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{D}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{B}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{C}};
+			\node at (0,-0.4) {\textit{(e)}};
+		\end{tikzpicture}
+		&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{A}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{D}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{C}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{B}};
+			\node at (0,-0.4) {\textit{(f)}};
+		\end{tikzpicture}
+		\\
+		% Fila 3
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{B}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{A}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{C}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{D}};
+			\node at (0,-0.4) {\textit{(g)}};
+		\end{tikzpicture}		
+		&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{B}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{A}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{D}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{C}};
+			\node at (0,-0.4) {\textit{(h)}};
+		\end{tikzpicture}		
+		&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{B}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{C}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{A}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{D}};
+			\node at (0,-0.4) {\textit{(i)}};
+		\end{tikzpicture}		
+		\\
+		% Fila 4
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{B}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{C}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{D}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{A}};
+			\node at (0,-0.4) {\textit{(j)}};
+		\end{tikzpicture}		
+				&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{B}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{D}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{A}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{C}};
+			\node at (0,-0.4) {\textit{(k)}};
+		\end{tikzpicture}
+				&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{B}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{D}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{C}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{A}};
+			\node at (0,-0.4) {\textit{(l)}};
+		\end{tikzpicture}
+		\\
+		% Fila 5
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{C}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{A}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{B}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{D}};
+			\node at (0,-0.4) {\textit{(m)}};
+		\end{tikzpicture}
+		&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{C}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{A}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{D}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{B}};
+			\node at (0,-0.4) {\textit{(n)}};
+		\end{tikzpicture}
+		&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{C}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{B}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{A}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{D}};
+			\node at (0,-0.4) {\textit{(ñ)}};
+		\end{tikzpicture}
+		\\
+		% Fila 6
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{C}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{B}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{D}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{A}};
+			\node at (0,-0.4) {\textit{(o)}};
+		\end{tikzpicture}
+		&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{C}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{D}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{A}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{B}};
+			\node at (0,-0.4) {\textit{(p)}};
+		\end{tikzpicture}
+		&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{C}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{D}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{B}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{A}};
+			\node at (0,-0.4) {\textit{(q)}};
+		\end{tikzpicture}
+		\\
+		% Fila 7
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{D}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{A}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{B}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{C}};
+			\node at (0,-0.4) {\textit{(r)}};
+		\end{tikzpicture}		
+		&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{D}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{A}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{C}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{B}};
+			\node at (0,-0.4) {\textit{(s)}};
+		\end{tikzpicture}		
+		&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{D}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{B}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{A}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{C}};
+			\node at (0,-0.4) {\textit{(t)}};
+		\end{tikzpicture}		
+		\\
+		% Fila 8
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{D}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{B}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{C}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{A}};
+			\node at (0,-0.4) {\textit{(u)}};
+		\end{tikzpicture}		
+		&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{D}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{C}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{A}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{B}};
+			\node at (0,-0.4) {\textit{(v)}};
+		\end{tikzpicture}
+		&
+		\begin{tikzpicture}
+			\draw[arrow] (-1.5,0) -- (2,0);
+			\node[dot] at (-1,0) {}; \node[above=2pt] at (-1,0) {\textit{D}};
+			\node[dot] at (-0.2,0) {}; \node[above=2pt] at (-0.2,0) {\textit{C}};
+			\node[dot] at (0.5,0) {}; \node[above=2pt] at (0.5,0) {\textit{B}};
+			\node[dot] at (1.2,0) {}; \node[above=2pt] at (1.2,0) {\textit{A}};
+			\node at (0,-0.4) {\textit{(w)}};
+		\end{tikzpicture}								
+		\\
+	};
+	
+\end{tikzpicture}
+\]
+\newpage
+	\textit{\textbf{Caso (a)}: \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	Este es caso fundamental.
+	}
+
+	\textit{\textbf{Caso (b)}: \\
+	$\overbar{AB} + \overbar{BD} + \overbar{DC} = \overbar{AC}$ \\
+	De la gráfica (b) tenemos: $\overbar{BD} = \overbar{BC} - \overbar{DC}$ y $\overbar{AC} = \overbar{AD} + \overbar{DC}$, sustituyendo en la expresión anterior \\
+	$\overbar{AB} + (\overbar{BC} - \overbar{DC}) + \overbar{DC} = \overbar{AD} + \overbar{DC}$ \\
+	Simplificando: \\
+	$\overbar{AB} + \overbar{BC} = \overbar{AD} + \overbar{DC}$ \\
+	$\overbar{AB} + \overbar{BC} - \overbar{DC} = \overbar{AD}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$
+	}
+
+	\textit{\textbf{Caso (c)}: \\
+	$\overbar{AC} + \overbar{CB} + \overbar{BD} = \overbar{AD}$ \\
+	De la gráfica (c) tenemos: $\overbar{BD} = \overbar{AD} - \overbar{AB}$ y $\overbar{AC} = \overbar{AD} - \overbar{CD}$, sustituyendo en la expresión anterior \\
+	$(\overbar{AD} - \overbar{CD}) + \overbar{CB} + (\overbar{AD} - \overbar{AB}) = \overbar{AD}$ \\
+	Simplificando \\
+	$2 \overbar{AD} - \overbar{CD} + (- \overbar{BC}) - \overbar{AB} = \overbar{AD}$ \\
+	$- \overbar{AB} - \overbar{BC} - \overbar{CD} = - \overbar{AD}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}	
+	
+	\textit{\textbf{Caso (d)}: \\
+	$\overbar{AC} + \overbar{CD} + \overbar{DB} = \overbar{AB}$ \\
+	De la gráfica (d) tenemos: $\overbar{AC} = \overbar{AB} - \overbar{CB}$ y $\overbar{DB} = \overbar{AB} - \overbar{AD}$, sustituyendo en la expresión anterior \\
+	$(\overbar{AB} - \overbar{CB}) + \overbar{CD} + (\overbar{AB} - \overbar{AD}) = \overbar{AB}$ \\
+	Simplificando \\
+	$2 \overbar{AB} - (- \overbar{BC}) + \overbar{CD} - \overbar{AD} = \overbar{AB}$ \\
+	$2 \overbar{AB} + \overbar{BC} + \overbar{CD} - \overbar{AB} = \overbar{AD}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}
+	
+	\textit{\textbf{Caso (e)}: \\
+	$\overbar{AD} + \overbar{DB} + \overbar{BC} = \overbar{AC}$ \\
+	De la gráfica (e) tenemos: $\overbar{DB} = \overbar{DC} - \overbar{BC}$ y $\overbar{AC} = \overbar{AB} + \overbar{BC}$, sustituyendo en la expresión anterior \\
+	$\overbar{AD} + (\overbar{DC} - \overbar{BC}) + \overbar{BC} = \overbar{AB} + \overbar{BC}$ \\
+	Simplificando \\
+	$\overbar{AD} + \overbar{DC} = \overbar{AB} + \overbar{BC}$ \\
+	$- \overbar{AB} - \overbar{BC} - \overbar{CD} = - \overbar{AD}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}
+	
+	\textit{\textbf{Caso (f)}: \\
+	$\overbar{AD} + \overbar{DC} + \overbar{CB} = \overbar{AB}$ \\
+	De la gráfica (f) tenemos: $\overbar{DC} = - \overbar{CD}$ y $\overbar{CB} = - \overbar{BC}$, sustituyendo en la expresión anterior \\
+	$\overbar{AD} + (- \overbar{CD}) + (- \overbar{BC}) = \overbar{AB}$ \\
+	Acomodando \\
+	$- \overbar{AB} - \overbar{BC} - \overbar{CD} = - \overbar{AD}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}
+	
+	\textit{\textbf{Caso (g)}: \\
+	$\overbar{BA} + \overbar{AC} + \overbar{CD} = \overbar{BD}$ \\
+	De la gráfica (g) tenemos: $\overbar{BD} = \overbar{BC} + \overbar{CD}$ y $\overbar{AC} = \overbar{AD} - \overbar{CD}$, sustituyendo en la expresión anterior \\
+	$\overbar{BA} + (\overbar{AD} - \overbar{CD}) + \overbar{CD} = \overbar{BC} + \overbar{CD}$ \\
+	Simplificando \\
+	$- \overbar{AB} - \overbar{BC} - \overbar{CD} = - \overbar{AD}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}
+
+	\textit{\textbf{Caso (h)}: \\
+	$\overbar{BA} + \overbar{AD} + \overbar{DC} = \overbar{BC}$ \\
+	De la gráfica (h) tenemos: $\overbar{BA} = - \overbar{AB}$ y $\overbar{DC} = - \overbar{CD}$, sustituyendo en la expresión anterior \\
+	$- \overbar{AB} + \overbar{AD} - \overbar{CD} = \overbar{BC}$ \\
+	Acomodando \\
+	$- \overbar{AB} - \overbar{BC} - \overbar{CD} = - \overbar{AD}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}
+
+	\textit{\textbf{Caso (i)}: \\
+	$\overbar{BC} + \overbar{CA} + \overbar{AD} = \overbar{BD}$ \\
+	De la gráfica (i) tenemos: $\overbar{CA} = \overbar{CD} - \overbar{AD}$ y $\overbar{BD} = \overbar{BA} + \overbar{AD}$, sustituyendo en la expresión anterior \\
+	$\overbar{BC} + (\overbar{CD} - \overbar{AD}) + \overbar{AD} = \overbar{BA} + \overbar{AD}$ \\
+	Acomodando \\
+	$- \overbar{BA} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}
+
+	\textit{\textbf{Caso (j)}: \\
+	$\overbar{BC} + \overbar{CD} + \overbar{DA} = \overbar{BA}$ \\
+	De la gráfica (j) tenemos: $\overbar{BA} = - \overbar{AB}$ y $\overbar{DA} = - \overbar{AD}$, sustituyendo en la expresión anterior \\
+	$\overbar{BC} + \overbar{CD} - \overbar{AD} = - \overbar{AB}$ \\
+	Acomodando \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}
+	
+	\textit{\textbf{Caso (k)}: \\
+	$\overbar{BD} + \overbar{DA} + \overbar{AC} = \overbar{BC}$ \\
+	De la gráfica (k) tenemos: $\overbar{BD} = \overbar{BA} - \overbar{DA}$ y $\overbar{AC} = \overbar{AD} + \overbar{DC}$, sustituyendo en la expresión anterior \\
+	$(\overbar{BA} - \overbar{DA}) + \overbar{DA} + (\overbar{AD} + \overbar{DC}) = \overbar{BC}$ \\
+	Acomodando \\
+	$- \overbar{AB} + \overbar{AD} - \overbar{CD} = \overbar{BC}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}
+	
+	\textit{\textbf{Caso (l)}: \\
+	$\overbar{BD} + \overbar{DC} + \overbar{CA} = \overbar{BA}$ \\
+	De la gráfica (l) tenemos: $\overbar{BD} = \overbar{BC} - \overbar{DC}$ y $\overbar{CA} = \overbar{DA} - \overbar{DC}$, sustituyendo en la expresión anterior \\
+	$(\overbar{BC} - \overbar{DC}) + \overbar{DC} + (\overbar{DA} - \overbar{DC}) = \overbar{BA}$ \\
+	Acomodando \\
+	$- \overbar{BA} + \overbar{BC} -(- \overbar{CD}) = - \overbar{DA}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}	
+	
+	\textit{\textbf{Caso (m)}: \\
+	$\overbar{CA} + \overbar{AB} + \overbar{BD} = \overbar{CD}$ \\
+	De la gráfica (m) tenemos: $\overbar{CA} = \overbar{CB} - \overbar{AB}$ y $\overbar{BD} = \overbar{AD} - \overbar{AB}$, sustituyendo en la expresión anterior \\
+	$(\overbar{CB} - \overbar{AB}) + \overbar{AB} + (\overbar{AD} - \overbar{AB}) = \overbar{CD}$ \\
+	Acomodando \\
+	$\overbar{CB} + \overbar{AD} - \overbar{AB} = \overbar{CD}$ \\
+	$- \overbar{AB} - \overbar{BC} - \overbar{CD} = - \overbar{AD}$ \\	
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}
+
+	\textit{\textbf{Caso (n)}: \\
+	$\overbar{CA} + \overbar{AD} + \overbar{DB} = \overbar{CB}$ \\
+	De la gráfica (n) tenemos: $\overbar{CA} = \overbar{CD} - \overbar{AD}$ y $\overbar{DB} = \overbar{AB} - \overbar{AD}$, sustituyendo en la expresión anterior \\
+	$(\overbar{CD} - \overbar{AD}) + \overbar{AD} + (\overbar{AB} - \overbar{AD}) = \overbar{CB}$ \\
+	Acomodando \\
+	$\overbar{CD} + \overbar{AB} - \overbar{AD} = \overbar{CB}$ \\
+	$\overbar{AB} - (- \overbar{BC}) + \overbar{CD} = \overbar{AD}$ \\	
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}	
+	
+	\textit{\textbf{Caso (ñ)}: \\
+	$\overbar{CB} + \overbar{BA} + \overbar{AD} = \overbar{CD}$ \\
+	De la gráfica (ñ) tenemos: $\overbar{CB} = - \overbar{BC}$ y $\overbar{BA} = - \overbar{AB}$, sustituyendo en la expresión anterior \\
+	$- \overbar{BC} - \overbar{AB} + \overbar{AD} = \overbar{CD}$ \\
+	Acomodando \\
+	$\overbar{CB} + \overbar{AD} - \overbar{AB} = \overbar{CD}$ \\
+	$- \overbar{AB} - \overbar{BC} - \overbar{CD} = - \overbar{AD}$ \\	
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}	
+	
+	\textit{\textbf{Caso (o)}: \\
+	$\overbar{CB} + \overbar{BD} + \overbar{DA} = \overbar{CA}$ \\
+	De la gráfica (o) tenemos: $\overbar{BD} = \overbar{BA} - \overbar{DA}$ y $\overbar{CA} = \overbar{CD} + \overbar{DA}$, sustituyendo en la expresión anterior \\
+	$\overbar{CB} + (\overbar{BA} - \overbar{DA}) + \overbar{DA} = \overbar{CD} + \overbar{DA}$ \\
+	Acomodando \\
+	$- \overbar{BC} - \overbar{AB} - \overbar{CD} = - \overbar{AD}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}	
+	
+	\textit{\textbf{Caso (p)}: \\
+	$\overbar{CD} + \overbar{DA} + \overbar{AB} = \overbar{CB}$ \\
+	De la gráfica (p) tenemos: $\overbar{DA} = - \overbar{AD}$ y $\overbar{CB} = - \overbar{BC}$, sustituyendo en la expresión anterior \\
+	$\overbar{CD} - \overbar{AD} + \overbar{AB} = - \overbar{BC}$ \\
+	Acomodando \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}	
+	
+	\textit{\textbf{Caso (q)}: \\
+	$\overbar{CD} + \overbar{DB} + \overbar{BA} = \overbar{CA}$ \\
+	De la gráfica (q) tenemos: $\overbar{DB} = \overbar{CB} - \overbar{CD}$ y $\overbar{CA} = \overbar{CD} + \overbar{DA}$, sustituyendo en la expresión anterior \\
+	$\overbar{CD} + (\overbar{CB} - \overbar{CD}) + \overbar{BA} = \overbar{CD} + \overbar{DA}$ \\
+	Acomodando \\
+	$- \overbar{AB} - \overbar{BC} - \overbar{CD} = - \overbar{AD}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}
+	
+	\textit{\textbf{Caso (r)}: \\
+	$\overbar{DA} + \overbar{AB} + \overbar{BC} = \overbar{DC}$ \\
+	De la gráfica (r) tenemos: $\overbar{DA} = - \overbar{AD}$ y $\overbar{DC} = - \overbar{CD}$, sustituyendo en la expresión anterior \\
+	$- \overbar{AD} + \overbar{AB} + \overbar{BC} = - \overbar{CD}$ \\
+	Acomodando \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}	
+	
+	\textit{\textbf{Caso (s)}: \\
+	$\overbar{DA} + \overbar{AC} + \overbar{CB} = \overbar{DB}$ \\
+	De la gráfica (s) tenemos: $\overbar{AC} = \overbar{DC} - \overbar{DA}$ y $\overbar{DB} = \overbar{DA} + \overbar{AB}$, sustituyendo en la expresión anterior \\
+	$\overbar{DA} + (\overbar{DC} - \overbar{DA}) + \overbar{CB} = \overbar{DA} + \overbar{AB}$ \\
+	Acomodando \\
+	$- \overbar{AB} - \overbar{BC} - \overbar{CD} = - \overbar{AD}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}
+
+	\textit{\textbf{Caso (t)}: \\
+	$\overbar{DB} + \overbar{BA} + \overbar{AC} = \overbar{DC}$ \\
+	De la gráfica (t) tenemos: $\overbar{DB} = \overbar{DA} - \overbar{BA}$ y $\overbar{AC} = \overbar{BC} - \overbar{BA}$, sustituyendo en la expresión anterior \\
+	$(\overbar{DA} - \overbar{BA}) + \overbar{BA} + (\overbar{BC} - \overbar{BA}) = \overbar{DC}$ \\
+	Acomodando \\
+	$-( - \overbar{AB}) + \overbar{BC} - \overbar{DC} = - \overbar{DA}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}
+	
+	\textit{\textbf{Caso (u)}: \\
+	$\overbar{DB} + \overbar{BC} + \overbar{CA} = \overbar{DA}$ \\
+	De la gráfica (u) tenemos: $\overbar{DB} = \overbar{DC} - \overbar{BC}$ y $\overbar{CA} = \overbar{BA} - \overbar{BC}$, sustituyendo en la expresión anterior \\
+	$(\overbar{DC} - \overbar{BC}) + \overbar{BC} + (\overbar{BA} - \overbar{BC}) = \overbar{DA}$ \\
+	Acomodando \\
+	$- \overbar{AB} - \overbar{BC} - \overbar{CD} = - \overbar{AD}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}	
+	
+	\textit{\textbf{Caso (v)}: \\
+	$\overbar{DC} + \overbar{CA} + \overbar{AB} = \overbar{DB}$ \\
+	De la gráfica (v) tenemos: $\overbar{DB} = \overbar{DC} + \overbar{CB}$ y $\overbar{CA} = \overbar{DA} - \overbar{DC}$, sustituyendo en la expresión anterior \\
+	$\overbar{DC} + (\overbar{DA} - \overbar{DC}) + \overbar{AB} = \overbar{DC} + \overbar{CB}$ \\
+	Acomodando \\
+	$\overbar{AB} - (- \overbar{BC}) - (- \overbar{CD}) = - (- \overbar{AD})$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+	}	
+	
+	\textit{\textbf{Caso (w)}: \\
+	$\overbar{DC} + \overbar{CB} + \overbar{BA} = \overbar{DA}$ \\
+	De la gráfica (w) tenemos: $\overbar{DC} = - \overbar{CD}$, $\overbar{CB} = - \overbar{BC}$, $\overbar{BA} = - \overbar{AB}$ y $\overbar{DA} = - \overbar{AD}$, sustituyendo en la expresión anterior \\
+	$(- \overbar{CD}) + (-\overbar{BC}) + (- \overbar{AB}) = (- \overbar{AD})$ \\
+	Acomodando \\
+	$- \overbar{AB} - \overbar{BC} - \overbar{CD} = - \overbar{AD}$ \\
+	$\overbar{AB} + \overbar{BC} + \overbar{CD} = \overbar{AD}$ \\
+}
+
+	
+	\item Hallar la distancia entre los puntos cuyas coordenadas son: $(-5)$ y
+	$(6)$; $(3)$ y $(-7)$: $(-8)$ y $(-12)$. \\
+
+	\textbf{\textit{Solución:}} \\
+	\noindent
+	\textit{
+		Nombrando los puntos: $P_1(-5)$ y $P_2(6)$; $P_3(3)$ y $P_4(-7)$; $P_5(-8)$ y $P_6(-12)$, la gráfica es: \\
+	}
+
+
+
+	\begin{center}
+		\begin{tikzpicture}[scale=0.4]
+			
+			\draw[very thick, -{Latex}] (-13,0) -- (10,0); % Línea continua con flecha moderna
+			% Puntos A, C y B
+			\filldraw[fill=white, draw=black, thick] (-5,0) circle (6pt);
+			\filldraw[fill=white, draw=black, thick] (6,0) circle (6pt);
+			\filldraw[fill=white, draw=black, thick] (3,0) circle (6pt);
+			\filldraw[fill=white, draw=black, thick] (-7,0) circle (6pt);
+			\filldraw[fill=white, draw=black, thick] (-8,0) circle (6pt);
+			\filldraw[fill=white, draw=black, thick] (-12,0) circle (6pt);
+			% Etiquetas
+			\node[above, yshift=3pt] at (-5,0) {\textbf{$P_1$}};
+			\node[above, yshift=3pt] at (6,0) {\textbf{$P_2$}};
+			\node[above, yshift=3pt] at (3,0) {\textbf{$P_3$}};
+			\node[above, yshift=3pt] at (-7,0) {\textbf{$P_4$}};
+			\node[above, yshift=3pt] at (-8,0) {\textbf{$P_5$}};
+			\node[above, yshift=3pt] at (-12,0) {\textbf{$P_6$}};
+			
+		\end{tikzpicture}
+	\end{center}
+	\noindent
+		\textit{
+			Por el Teorema 1 del Artículo 3:\\[1ex]
+			Para los puntos $P_1(-5)$ y $P_2(6)$, tenemos:
+			$\overbar{P_1P_2} = |6 - (-5)| = 11$ \\[1ex]
+			Para los puntos $P_3(3)$ y $P_4(-7)$, tenemos:
+			$\overbar{P_3P_4} = |-7 - 3| = 10$ \\[1ex]
+			Para los puntos $P_5(-8)$ y $P_6(-12)$, tenemos:
+			$\overbar{P_5P_6} = |-8 - (-12)| = 4$
+		}		
+	
+	\item La distancia entre dos puntos es 9. Si uno de los puntos es $(-2)$,
+	hallar el otro punto. (Dos casos.) \\
+	
+		\begin{center}
+		\begin{tikzpicture}[scale=0.3]
+			
+			\draw[very thick, -{Latex}] (-13,0) -- (10,0); % Línea continua con flecha moderna
+			% Puntos A, C y B
+			\filldraw[fill=white, draw=black, thick] (-11,0) circle (8pt);
+			\filldraw[fill=white, draw=black, thick] (-2,0) circle (8pt);
+			\filldraw[fill=white, draw=black, thick] (7,0) circle (8pt);
+			\filldraw[fill=white, draw=black, thick] (0,0) circle (8pt);
+			% Etiquetas
+			\node[above, yshift=3pt] at (-11,0) {\textbf{$P_1$}};
+			\node[above, yshift=3pt] at (-2,0) {\textbf{$P(-2)$}};
+			\node[above, yshift=3pt] at (7,0) {\textbf{$P_2$}};
+			\node at (0,-1.2) {$O$};
+			
+		\end{tikzpicture}
+	\end{center}
+	
+	\textbf{\textit{Solución:}} \\
+	\noindent
+	\textit{
+		De acuerdo con el Teorema 1 del Artículo 3: \\
+		$d = |\overbar{P_1P_2}| = |x_2 - x_1|$ \\
+		Por la definición de valor absoluto: 
+		$x_2 - x_1 = d$ y $x_2 - x_1 = -d$ \\
+		Primer caso: $x_2 - x_1 = d$ \\
+		$x_2 - (-2) = 9$ \\
+		De donde $x_2 = 7$ \\[1ex]
+		Segundo caso: $x_2 - x_1 = -d$ \\
+		$x_2 - (-2) = -9$ \\
+		De donde $x_2 = -11$
+	}
+	
+	\item En un sistema coordenado lineal, $P_1(x_1)$ y $P_2(x_2)$ son los puntos extremos dados de un segmento dirigido. Demostrar que la coordenada $(x)$ de un punto $P$ que divide a $P_1P_2$ en la razón dada $r = \overbar{P_1P} : \overbar{PP_2}$ es
+	
+	\begin{equation*}
+	\centering
+		x = \dfrac{x_1 + r x_2}{1 + r}, \quad r \neq -1 .
+	\end{equation*}
+	
+	\begin{center}
+		\begin{tikzpicture}
+			
+			\draw[very thick, -{Latex}] (-2,0) -- (3,0); % Línea continua con flecha moderna
+			% Puntos A, C y B
+			\filldraw[fill=white, draw=black, thick] (-1,0) circle (3pt);
+			\filldraw[fill=white, draw=black, thick] (1.5,0) circle (3pt);
+			% Etiquetas
+			\node[above, yshift=3pt] at (-1,0) {\textbf{$P_1$}};
+			\node[above, yshift=3pt] at (1.5,0) {\textbf{$P_2$}};			
+		\end{tikzpicture}
+	\end{center}
+	
+		\textit{
+		De acuerdo con el Teorema 1 del Artículo 3: \\
+		$\overbar{P_1P} = x - x_1$ y $\overbar{PP_2} = x_2 - x$ \\
+		sustituyendo en $r = \overbar{P_1P} : \overbar{PP_2}$ \\
+		\[
+			\dfrac{x - x_1}{x_2 - x} =r 
+		\]		
+		}
+		Despejando $x$ tenemos que: \\
+		$x - x_1 = r (x_2 -x)$ \\
+		$x + r x = x_1 + r x_2$ \\
+		$x(1 + r) = x_1 + r x_2$ \par
+		$x = \dfrac{x_1 + r x_2}{1 + r}$ \par
+		Con $r \neq -1$ para evitar la división por cero.
+		\textit{
+		}
+	
+	\item Haciendo $r = 1$ en la fórmula obtenida en el ejercicio 6, demostrar que
+	la coordenada del punto medio de un segmento rectilíneo es la media aritmética
+	de las coordenadas de sus puntos extremos. \par
+	
+		\begin{center}
+		\begin{tikzpicture}
+			
+			\draw[very thick, -{Latex}] (-2,0) -- (3,0); % Línea continua con flecha moderna
+			% Puntos A, C y B
+			\filldraw[fill=white, draw=black, thick] (-1,0) circle (3pt);
+			\filldraw[fill=white, draw=black, thick] (1.5,0) circle (3pt);
+			\filldraw[fill=white, draw=black, thick] (0.25,0) circle (3pt);
+			% Etiquetas
+			\node[above, yshift=3pt] at (-1,0) {\textbf{$P_1$}};
+			\node[above, yshift=3pt] at (1.5,0) {\textbf{$P_2$}};
+			\node[above, yshift=3pt] at (0.25,0) {\textbf{$P_m$}};		
+		\end{tikzpicture}
+	\end{center}
+	
+	
+	
+	\item Hallar los puntos de trisección y el punto medio del segmento dirigido
+	cuyos extremos son los puntos $(- 7)$ y $(- 19)$. \par
+	
+	\item Un extremo de un segmento dirigido es el punto $(- 8)$ y su punto
+	medio es $(3)$. Hallar la coordenada del otro extremo. \par
+	
+	\item Los extremos de un segmento dirigido son los puntos $P_1 (4)$ y $P_2 (- 2)$.
+	Hallar la razón $\overbar{P_2P} : \overbar{PP_1}$ en que el punto $P (7)$ divide a este segmento. \par
+	
+	
+	
+	\item Un cuadrado, de lado igual a $2 a$, tiene su centro en el origen y sus
+	lados son paralelos a los ejes coordenados, Hallar las coordenadas de sus cuatro
+	vértices. \par
+	
+	\begin{center}
+	\begin{tikzpicture}[line cap=round, scale=0.8] % Flechas bonitas
+		\draw[very thick] (-4,0) -- (0,0);
+		\draw[very thick, -{Latex}] (0,0) -- (4,0) node[right] {$X$};
+		\draw[very thick] (0,-4) -- (0,0);
+		\draw[very thick, -{Latex}] (0,0) -- (0,4) node[above] {$Y$};
+		\node[left] at (-4,0) {$X'$};
+		\node[below] at (0,-4) {$Y'$};
+		\node[below left] at (0,0) {$O$};
+		
+		\draw[thick, dashed] (-2,-2) -- (-2,2); % Línea A-B
+		\draw[thick, dashed] (-2,2) -- (2,2);  % Línea B-C
+		\draw[thick, dashed] (2,2) -- (2,-2); % Línea C-D
+		\draw[thick, dashed] (2,-2) -- (-2,-2); % Línea D-A
+		
+		\filldraw[fill=white, draw=black, thick] (-2,-2) circle (3pt) node[below left] {$C$};
+		\filldraw[fill=white, draw=black, thick] (2,2) circle (3pt) node[above right] {$A$};
+		\filldraw[fill=white, draw=black, thick] (-2,2) circle (3pt) node[above left] {$D$};
+		\filldraw[fill=white, draw=black, thick] (2,-2) circle (3pt) node[below right] {$B$};
+
+	\end{tikzpicture}
+	\end{center}
+	
+	\textit{
+	De acuerdo con el Artículo 4, cada vértice del cuadrado corresponde a un par ordenado de números reales. El centro del cuadrado está en el origen, por lo tanto, las distancias perpendiculares de cada vértice a los ejes coordenados definen, en cada caso, las coordenadas buscadas. La distancia a cada eje para todos los puntos es $a$. Por lo tanto, \\	
+	Las coordenadas de $A$ son: $A(a,a)$, en el primer cuadrante. \\
+	Las coordenadas de $B$ son: $A(a,-a)$, en el cuarto cuadrante.	\\
+	Las coordenadas de $C$ son: $A(-a,-a)$, en el tercer cuadrante. \\
+	Las coordenadas de $D$ son: $A(-a,a)$, en el segundo cuadrante.
+	}
+		
+	\item Tres vértices de un rectángulo son los puntos $(2, - 1)$, $(7, - 1)$ y
+	$(7, 3)$ . Hallar el cuarto vértice y el área del rectángulo. \par
+	
+	\begin{center}
+	\begin{tikzpicture}[line cap=round, scale=0.8] % Flechas bonitas
+		\draw[very thick] (-2,0) -- (0,0);
+		\draw[very thick, -{Latex}] (0,0) -- (9,0) node[right] {$X$};
+		\draw[very thick] (0,-3) -- (0,0);
+		\draw[very thick, -{Latex}] (0,0) -- (0,5) node[above] {$Y$};
+		\node[left] at (-2,0) {$X'$};
+		\node[below] at (0,-3) {$Y'$};
+		\node[below left] at (0,0) {$O$};
+		
+		\draw[thick] (2,-1) -- (7,-1); % Línea A-B
+		\draw[thick] (7,-1) -- (7,3);  % Línea B-C
+		\draw[thick] (7,3) -- (2,3); % Línea C-D
+		\draw[thick] (2,-1) -- (2,3); % Línea D-A
+		
+		\filldraw[fill=white, draw=black, thick] (2,-1) circle (3pt) node[below left] {$A(2,-1)$};
+		\filldraw[fill=white, draw=black, thick] (7,-1) circle (3pt) node[below right] {$B(7,-1)$};
+		\filldraw[fill=white, draw=black, thick] (7,3) circle (3pt) node[above right] {$C(7,3)$};
+		\filldraw[fill=white, draw=black, thick] (2,3) circle (3pt) node[above left] {$D(x,y)$};
+		
+	\end{tikzpicture}
+	\end{center}	
+	
+	
+	
+	
+	
+	\item Los vértices de un triángulo rectángulo son los puntos $(1, - 2)$,
+	$(4, - 2)$, $(4, 2)$. Determinar las longitudes de los catetos. y después calcular
+	el área del triángulo y la longitud de la hipotenusa. \par
+	
+	
+	
+	\item En el triángulo rectángulo del ejercicio 13, determinar primero los
+	puntos medios de los catetos y, después, el punto medio de la hipotenusa. \par
+	
+	
+	
+	\item Hallar la distancia del origen al punto $(a, b)$. \par
+	
+	
+	
+	\item Hallar la distancia entre los puntos $(6, 0)$ y $(0, - 8)$. \par
+	
+	
+	
+	\item Los vértices de un cuadrilátero son los puntos $(1, 3)$ , $(7, 3)$, $(9, 8)$
+	y $(3, 8)$, Demostrar que el cuadrilátero es un paralelogramo y calcular su área. \par
+	
+	
+	
+	
+	
+	\item Dos de los vértices de un triángulo equilátero son los puntos $(- 1, 1)$
+	y $(3, 1)$. Hallar las coordenadas del tercer vértice. (Dos casos.) \par
+	
+	
+	\item Demostrar que los puntos $(- 5, 0)$, $(0, 2)$ y $(0, - 2)$ son los vértices
+	de un triángulo isósceles, y calcular su área. \par
+	
+	
+	
+	\item Demostrar que los puntos $(0, 0)$, $(3, 4)$, $(8, 4)$ y $(5, 0)$ son tos
+	vértices de un rombo, y calcular su área. \par
+
+
+\end{enumerate}
+\newpage
+	
+\textbf{Ejercicios, Grupo 2, página 15.} \\
+\indent Dibujar una figura para cada ejercicio.	
+	
+\begin{enumerate}[label=\arabic*., start=1]	
+	
+\item Hallar el perímetro del cuadrilátero cuyos vértices son $(- 3, -1)$,
+$(0, 3)$, $(3, 4)$, $(4. -1)$. \par
+
+
+
+\item Demostrar que los puntos $( - 2, - 1)$, $(2, 2)$, $(5, - 2)$ , son los
+vértices de un triángulo isósceles. \par
+
+
+
+\item Demostrar que los puntos $(2, - 2)$, $(- 8, 4)$, $(5, 3)$ son los vértices
+de un triángulo rectángulo, y hallar su área. \par
+
+
+
+\item Demostrar que los tres puntos $(12, 1)$ , $(- 3, - 2)$, $(2, - 1)$ son
+colineales, es decir, que están sobre una misma línea recta. \par
+
+
+
+\item Demostrar que los puntos $(0, 1)$, $(3, 5)$, $(7, 2)$, $(4, -2)$ son los
+vértices de un cuadrado. \par
+
+
+\item Los vértices de un triángulo son A(J, 8), B(2, -1) y C(6, - I).
+Si D es el punto medio del lado BC. calcular la longitud de la mediana AD. \par
+
+
+
+\item Demostrar que los cuatro puntos (l. 1), (3, 5), (11. 6), (9, 2)
+son los vértices de un paralelogramo. \par
+
+
+
+\item Calcular el área del triángulo cuyos vértices son los puntos (O, O),
+(l. 2), (3, -4). Sugestión. Úsese la segunda fórmula del Apéndice IA, l. \par
+
+
+
+\item Uno de los extremos de un segmento rectilíneo de longitud 5 es el punto
+$(3, - 2)$. Si la abscisa del otro extremo es 6 hallar su ordenada. (Dos soluciones.) \par
+
+
+
+\item Determinar la ecuación algebraica que expresa el hecho de que el punto
+$(x, y)$ equidista de los dos puntos $(- 3, 5)$, $(7, - 9)$. \par
+
+
+\item Hallar los puntos de trisección y el punto medio del segmento cuyos
+extremos son los puntos (- 2, 3) y (6, - 3). \par
+
+
+
+\item Los puntos extremos de un segmento son $P1 (2, 4)$ y $P2 (8. - 4)$ .
+Hallar el punto P $(x, y)$ que divide a este segmento en dos partes tales que
+$P2P: PP1 = - 2$. \par
+
+
+
+\item Uno de los puntos extremos de un segmento es el punto $(7, 8)$. y su
+punto medio es (4, 3). Hallar el otro extremo. \par
+
+
+
+\item Los extremos de un segmento son los puntos $P_1 (7, 4)$ y $P_2 (-1. -4)$ .
+Hallar la razón $P1P : PP_2$ en que el punto $P (l. - 2)$ divide al segmento. \par
+
+
+
+\item Los puntos medios de los lados de un triángulo son $(2, 5)$, $(4, 2)$ y
+$(1, 1)$. Hallar las coordenadas de los tres vértices. \par
+
+
+
+\item Los vértices de un triángulo son $A (- l. J)$, $B (3, 5)$ y $C (7, - 1)$.
+Sí D es el punto medía del lado AB y E es el punto medio del lado BC, demostrar
+que la longitud del segmento DE es la mitad de la longitud del lado AC. \par
+
+
+
+\item En el triángulo rectángulo del ejercicio 3, demostrar que el punto medio
+de la hipotenusa equidista de los tres vértices. \par
+
+
+\item Demostrar que los segmentos que unen los puntos medios de los lados
+sucesivos del cuadrilátero del ejercicio 1 forman un paralelogramo. \par
+
+
+
+\item Los vértices de un triángulo son $(2, - 1)$ , $( - 4, 7)$ , $(8, O)$. Hallar,
+para cada una de las medianas, el punto de trisección más cercano al punto medio
+del lado correspondiente. Demostrar que este punto es el mismo para cada una
+de las medianas y, por tanto, que las medianas concurren en un punto. Este
+punto se llama baricentro del triángulo. \par
+
+
+
+\item En el triángulo cuyos vértices son $(x_1, y_1)$, $(x_2, y_2)$, $(x_3, y_3)$,
+demostrar que las coordenadas del baricentro son\par
+
+\[
+\left( \tfrac{1}{3}[x_1 + x_2 + x_3], \tfrac{1}{3}[y_1 + y_2 + y_3]\right) 
+\]
+
+Utilizar este resultado para comprobar el ejercicio 19.\par
+
+
+	
+\end{enumerate}
+
+\newpage
+
+\textbf{Ejercicios, Grupo 3, página 24.} \\
+\indent Dibujar una figura para cada ejercicio.	
+
+	
+\begin{enumerate}[label=\arabic*., start=1]	
+
+\item Dígase el ángulo de inclinación de cada una de las siguientes rectas dirigidas:
+a) El eje X. b) El eje Y. e) Una recta paralela al eje X y dirigida
+hacia la derecha. d) Una recta paralela al eje X v dirigida hacia la
+izquierda. \par
+
+
+
+\item Dígase la pendiente de cada una de las siguientes rectas dirigidas: a) El
+eje X. b) U na rtcta paralela al eje X y dirigida ya sea a la derecha o a la izquierda.
+e) La recta que pasa por el origen y biseca al cuadrante l. d) La recta que pasa por el origen y biseca al cuadrante II. \par
+
+
+
+\item Demostrar el teorema 4 del Artículo 8, empleando una figura en la cual el ángulo de inclinación a sea obtuso. \par
+
+
+
+\item Hallar la pendiente y el ángulo de inclinación de la recta que pasa por los puntos $(- 3, 2)$ y $(7, - 3)$. \par
+
+
+
+\item Los vértices de un triángulo son los punto11 $(2, - 2)$, $(- l. 4)$ y $(4. ,S)$. Calcular la pendiente de cada uno de sus lados. \par
+
+
+
+\item Demostrar, por medio dependientes, que los puntos $(9, 2)$, $(11. 6)$, $(3, 5)$ y $(1, 1)$ son vértices de un paralelogramo. \par
+
+
+
+\item Una recta de pendiente 3 pasa por el punto $(3, 2)$. La abscisa de otro
+punto de la recta es 4. Hallar su ordenada. \par
+
+
+
+\item Una recta de pendiente $- 2$ pasa por el punto $(2. 7)$ y por los puntos
+$A$ y $B$. Si la ordenada de $A$ es $J$ y la abscisa de $B$ es $6$, ¿cuál es la abscisa de A y cuál la ordenada de $B$? \par
+
+
+
+\item Tres de los vértices de un paralelogramo son $(- l. 4)$, $(l, ~ 1)$ y
+$(6, J)$. Si la ordenada del cuarto vértice es 6, ¿cuál es su abscisa? \par
+
+
+\item Hallar los ángulos interiores del triángulo cuyos vértices son los puntos
+$(- 2, 1)$, $(3, 4)$ y $(5, - 2)$. Comprobar los resultados. \par
+
+
+
+\item Demostrar que los puntos (l.1), (5, J), (8, 0) y (4, -2) son vértices
+de un paralelogramo, y hallar su ángulo obtuso. \par
+
+
+
+\item Demostrar que los puntos (l. 1), (5, J) y (6, - 4) son vértices de un triángulo isósceles, 
+y hallar uno de los ángulos iguales.\par
+
+
+
+\item Hallar los- ángulos del cuadrilátero cuyos vértices son los puntos
+(2. 5), (7, J). (6, 1) y (O, O). Comprobar los resultados. \par
+
+
+
+\item Dos rectas se cortan formando un ángulo de 135°. Sabiendo que la recta
+final tiene una pendiente de - J, calcular la pendiente de la recta inicial. \par
+
+
+
+\item Dos rectas se cortan formando un ángulo de 45°. La recta inicial pasa
+por los puntos (- 2, 1) y (9, 7) y la recta final pasa por el punto (J, 9) y
+por el punto A cuya abscisa es - 2. Hallar la ordenada de A. \par
+
+
+
+\item Hallar el área del triángulo cuyos vértices son A (l. - J), B (3, 3) y
+C (6, - 1) empleando el seno del ángulo BAC. Sugestión. Ver Apéndice
+IC, 12. \par
+
+
+
+\item Por medio de las pendientes demuéstrese que los tres puntos (6. - 2) ,
+(2, 1) y ( - 2, 4) son colineales. \par
+
+
+
+\item Una recta pasa por los dos puntos (-2, -J), (4, !). Si un punto
+de abscisa 10 pertenece a la recta, ¿cuál es su ordenada? \par
+
+
+
+\item Hallar la ecuación a la cual debe satisfacer cualquier punto P (x, y) que
+pertenezca a la recta que pasa por los dos puntos (2. - 1), (7, J). \par
+
+
+
+\item Hallar la ecuación a la cual debe satisfacer cualquier punto P (x, y)
+que pertenezca a la recta que pasa por el punto (J, - 1) y que tiene una pendiente
+igual a 4. \par
+
+
+
+\item Demostrar que la recta que pasa por los dos puntos (- 2, 5) y (4, 1)
+es perpendicular a la que pasa por los dos puntos (- l. 1) y (J, 7). \par
+
+
+
+\item Una recta 11 pasa por los puntos (J, 2) y (- 4, - 6), y otra recta l2
+pasa por el punto (- 7, 1) y el punto A cuya ordenada es - 6. Hallar la abscisa
+del punto A. sabiendo que 11 es perpendicular a l2. \par
+
+
+
+\item Demostrar que los tres puntos (2, 5), (8, - 1) y ( - 2, 1) son los
+vértices de un triángulo rectángulo, y hallar sus ángulos agudos. \par
+
+
+
+\item Demostrar que los cuatro puntos (2, 4), (7, J), (6, - 2) y (1. -1)
+son vértices de un cuadrado y que sus diagonales son perpendiculares v se dividen
+mutuamente en partes iguales. \par
+
+
+
+\item Demostrar que los cuatro puntos (2, 2), (5, 6). (9, 9) y (6, 5) son
+vértices de un rombo y que sus diagonales son perpendiculares y se cortan en su
+punto medio. \par
+
+\end{enumerate}
+
+
+\newpage
+
+\textbf{Ejercicios, Grupo 4, página 29.} \\
+\indent Los teoremas enunciados en los siguientes ejercicios deben demostrarse analíticamente. Para cada ejercicio dibújese una figura colocada, con respecto a los
+ejes coordenados, de manera que facilite la demostración.
+
+
+
+
+\begin{enumerate}[label=\arabic*., start=1]
+\item Las diagonales de un paralelogramo se dividen mutuamente en partes
+iguales. \par
+
+
+
+\item Enunciar y demostrar el teorema recíproco del anterior. \par
+
+
+
+\item Las diagonales de un rombo son perpendiculares y se cortan en su punto
+medio. \par
+
+
+
+\item El segmento de recta que une los puntos medios de dos lados cualesquiera
+de un triángulo es paralelo al tercer lado e igual a su mitad. \par
+
+
+
+\item El punto medio de la hipotenusa de un triángulo rectángulo equidista de
+los tres vértices. \par
+
+
+
+\item Los ángulos opuestos a los lados iguales de un triángulo isósceles son
+iguales. \par
+
+
+
+\item Enunciar y demostrar el recíproco del teorema del ejercicio 6. \par
+
+
+
+\item Si las diagonales de un paralelogramo son iguales, la figura es un rectángulo.
+9. Las medianas correspondientes a los lados iguales de un triángulo isósceles
+son iguales. \par
+
+
+
+\item Enunciar y demostrar el recíproco del teorema del ejercicio 9. \par
+
+
+
+\item Los dos segmentos que se obtienen uniendo dos vértices opuestos de un
+paralelogramo con los puntos medios de dos lados opuestos son iguales y
+paralelos. \par
+
+
+
+\item El segmento que une los puntos medios de los lados no paralelos de
+un trapecio es paralelo a las bases e igual a su semisuma. \par
+
+
+
+\item El segmento que une los puntos medios de las diagonales de un trapecio
+es igual a la mitad de la diferencia de las longitudes de los lados paralelos. \par
+
+
+
+\item La suma de los cuadrados de los lados de un paralelogramo cualquiera es
+igual a la suma de los cuadrados de sus diagonales. \par
+
+
+
+\item Los segmentos que unen los puntos medios de cada dos lados opuestos
+de un cuadrilátero cualquiera se bisecan entre sí. \par
+
+
+
+\item Los segmentos que unen los puntos medios de cada dos lados contiguos
+de un rectángulo forman un rombo. \par
+
+
+
+\item Los segmentos que unen los puntos medios de cada par de lados contiguos
+de un rombo forman un rectángulo. \par
+
+
+
+\end{enumerate}
+
+
+
