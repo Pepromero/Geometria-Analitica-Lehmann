@@ -1,8 +1,8 @@
 # Fdb version 4
-["pdflatex"] 1768879455.59895 "d:/ProyectosProgramación/Geometría Analítica/Geometria Analitica Lehmann/main.tex" "main.pdf" "main" 1768879458.11528 0
-  "TeX_files/chapter01.aux" 1768879457 703 c8fccfd01a65f393bdefd20697881ce3 "pdflatex"
+["pdflatex"] 1768879555.5876 "d:/ProyectosProgramación/Geometría Analítica/Geometria Analitica Lehmann/main.tex" "main.pdf" "main" 1768879558.07072 0
+  "TeX_files/chapter01.aux" 1768879557 703 c8fccfd01a65f393bdefd20697881ce3 "pdflatex"
   "TeX_files/chapter01.tex" 1749322945 47541 6e1902e83c404df8242e03b324aca6fe ""
-  "TeX_files/chapter02.aux" 1768879457 699 46dc9d1e5a51926ac4f97acc0c290f38 "pdflatex"
+  "TeX_files/chapter02.aux" 1768879557 699 46dc9d1e5a51926ac4f97acc0c290f38 "pdflatex"
   "TeX_files/chapter02.tex" 1750532362 4403 02bb987d960fa5fd00bcd78d29b53316 ""
   "c:/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1749429429 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "c:/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1749432047 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -203,10 +203,10 @@
   "c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1749438630 5569470 f263a82cf6bb394f5bc87b63f38b78df ""
   "c:/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt" 1749438790 3598362 2c3b27107f502fffc6a9b4ef7b3e10a2 ""
   "c:/texlive/2025/texmf.cnf" 1749438606 713 e69b156964470283e0530f5060668171 ""
-  "d:/ProyectosProgramación/Geometría Analítica/Geometria Analitica Lehmann/main.tex" 1750519496 2836 70f8de4ab47dc381cacf2190fa421002 ""
-  "main.aux" 1768879457 299 c244ca220f78820a15754a47dca4afbb "pdflatex"
-  "main.tex" 1750519496 2836 70f8de4ab47dc381cacf2190fa421002 ""
-  "main.toc" 1768879457 166 26c2570a58ee4f3df6dc6a365798b1e1 "pdflatex"
+  "d:/ProyectosProgramación/Geometría Analítica/Geometria Analitica Lehmann/main.tex" 1768879554 2899 fff4217cfe1028c1bc9280cbcedb662c ""
+  "main.aux" 1768879557 299 c244ca220f78820a15754a47dca4afbb "pdflatex"
+  "main.tex" 1768879554 2899 fff4217cfe1028c1bc9280cbcedb662c ""
+  "main.toc" 1768879557 166 26c2570a58ee4f3df6dc6a365798b1e1 "pdflatex"
   (generated)
   "TeX_files/chapter01.aux"
   "TeX_files/chapter02.aux"
